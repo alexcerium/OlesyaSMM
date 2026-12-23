@@ -732,6 +732,24 @@ a:hover{
     background var(--transition-med);
 }
 
+.pricing-card--recommended{
+  border:2px solid var(--color-accent-2);
+}
+
+.pricing-recommendation{
+  display:block;
+  margin-top:.5rem;
+  color:var(--color-accent-2);
+  font-family:var(--ff-base);
+  font-size:var(--fs-xs);
+  letter-spacing:.04em;
+}
+
+.features .feature-highlight{
+  color:var(--color-accent-2);
+  font-weight:600;
+}
+
 .pricing-card:hover{
   box-shadow:var(--shadow-soft);
   transform:translateY(-4px);
